@@ -1,0 +1,11 @@
+
+
+POST http://localhost:3002/rider-coordinates
+Content-Type: application/json
+
+
+{
+    "lat" :12.12,
+    "lng" : 10.12,
+    "rider" : "dwarfsd"
+}
